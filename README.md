@@ -13,11 +13,11 @@ All paths are defined **authoritatively** in `paths.py`. If a path here disagree
 
 ## Python Environment
 
-Conda environment with Python 3.10 and MNE 1.7 (Windows build strings):
+Python 3.10 virtual environment (MNE 1.7), works with a plain `venv` or a conda env:
 
 ```powershell
-conda env create -f environment_short.yml
-conda activate MEGEYEHS
+python -m venv D:\venvs\MEGEYEHS
+D:\venvs\MEGEYEHS\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 `paths.py` picks the project root from the output of `whoami`. On a new computer, add an `elif` branch with

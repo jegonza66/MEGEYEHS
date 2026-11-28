@@ -1,0 +1,35 @@
+# Python 3.10. Versions match the conda env the analysis was run with (formerly environment_short.yml)
+numpy==1.26.4
+scipy==1.13.0
+pandas==1.5.3
+matplotlib==3.8.4
+seaborn==0.12.2
+scikit-learn==1.4.2
+statsmodels==0.14.0
+tqdm==4.66.2
+h5io==0.2.2
+
+mne==1.7.0
+mne-connectivity==0.6.0
+mne-qt-browser==0.6.2
+nibabel==5.2.1
+nilearn==0.10.4
+dipy==1.9.0
+
+# 3D plots (coregistration, source estimates)
+pyvista==0.43.8
+pyvistaqt==0.11.0
+vtk==9.2.6
+PyQt5==5.15.10
+
+# pip-only packages, missing from the old conda export
+remodnav==1.1.2
+mni-to-atlas==1.2.0
+umap-learn==0.5.7
+# netplotbrain imports networkx and skimage without declaring them
+netplotbrain==0.3.0
+networkx==3.4.2
+scikit-image==0.25.2
+statannotations==0.7.2
+# mne-rsa 1.0 pulls PySide6 on top of PyQt5; 0.9.1 has the same rsa/plot_rdms API
+mne-rsa==0.9.1
